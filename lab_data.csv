@@ -1,0 +1,11 @@
+Patient_ID,Age,Glucose_Value,Glucose_Unit,Cholesterol_Value,Cholesterol_Unit,Hemoglobin,Blood_Pressure
+P001,45,110,mg/dL,190,mg/dL,13.5,120/80
+P002,60,6.8,mmol/L,5.2,mmol/L,14.1,140/90
+P003,52,450,mg/dL,210,mg/dL,12,130/85
+P004,34,5.1,mmol/L,180,mg/dL,,110/70
+P005,29,,mg/dL,4.8,mmol/L,15.2,115/75
+P006,70,95,mg/dL,900,mg/dL,11.8,160/100
+P007,48,7.9,mmol/L,,mg/dL,13.9,125/82
+P008,55,102,mg/dL,5.5,mmol/L,14.6,
+P009,40,3.2,mmol/L,160,mg/dL,16,118/76
+P010,65,1000,mg/dL,6.1,mmol/L,9.5,180/110
